@@ -124096,6 +124096,7 @@ edgrow
 edgy
 edh
 edhs
+ediacaran
 edibile
 edibilities
 edibility
@@ -136579,6 +136580,7 @@ etruscan
 etruscans
 etruscologist
 etruscology
+etsako
 etta
 ettarre
 ettercap
@@ -397343,6 +397345,7 @@ spewing
 spews
 spewy
 spex
+spexin
 speyeria
 sphacel
 sphacelaria
